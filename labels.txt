@@ -1,0 +1,3 @@
+0 Fast food (burgers, fries, pizza)
+1 Fruit & vegetables
+2 Sweets & desserts
