@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image, ImageOps
 from keras.models import load_model
 
-st.set_page_config(page_title="Everyday Food or Occasional Treat?", page_icon="🥗")
+st.set_page_config(page_title="Everyday Food or Occasional Treat? TESTING PROJECT", page_icon="🥗")
 
 # Rough, typical info for each group. Edit the keywords and text to match your class names.
 FOOD_INFO = {
