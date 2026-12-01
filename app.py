@@ -44,7 +44,7 @@ def load_everything():
 
 model, labels = load_everything()
 
-st.title("🥗 Everyday Food or Occasional Treat?")
+st.title("🥗 Everyday Food or Occasional Treat? TESTING PROJECT")
 st.write("Upload a photo of food or take one, and the AI will guess which group it belongs to.")
 st.info("For learning only, not medical or nutrition advice. No single food is 'good' or 'bad'; a balanced diet is what matters.")
 
